@@ -9,26 +9,29 @@ body {
   transition: all 0.3s ease;
 }
 
-/* LIGHT THEME */
+
+/* ================= THEME ================= */
+
 .light {
   background: linear-gradient(135deg, #e0f7fa, #fce4ec);
   color: #222;
   min-height: 100vh;
 }
 
-/* DARK THEME */
 .dark {
   background: linear-gradient(135deg, #1e293b, #0f172a);
   color: #f4f4f4;
   min-height: 100vh;
 }
 
-/* Navbar */
+
+/* ================= NAVBAR ================= */
+
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px 40px;
+  padding: 22px 40px;
   backdrop-filter: blur(10px);
   background: rgba(255,255,255,0.2);
 }
@@ -37,25 +40,39 @@ body {
   background: rgba(0,0,0,0.3);
 }
 
+.navbar h2 {
+  font-size: 1.6rem;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
 .nav-links a {
-  margin-left: 20px;
   text-decoration: none;
   font-weight: 500;
   color: inherit;
+  transition: 0.3s;
 }
 
 .nav-links a:hover {
   opacity: 0.7;
 }
 
-/* Container */
+
+/* ================= CONTAINER ================= */
+
 .container {
   max-width: 1100px;
   margin: auto;
   padding: 60px 20px;
 }
 
-/* Hero Section */
+
+/* ================= HERO ================= */
+
 .hero {
   text-align: center;
   margin-bottom: 60px;
@@ -63,7 +80,7 @@ body {
 
 .hero h1 {
   font-size: 2.8rem;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
 }
 
 .hero p {
@@ -71,14 +88,18 @@ body {
   opacity: 0.8;
 }
 
-/* Grid */
+
+/* ================= GRID ================= */
+
 .grid {
   display: grid;
   gap: 25px;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
 }
 
-/* Card */
+
+/* ================= CARD ================= */
+
 .card {
   padding: 25px;
   border-radius: 16px;
@@ -93,11 +114,14 @@ body {
 .dark .card {
   background: #1e293b;
 }
+
 .card:hover {
   transform: translateY(-8px);
 }
-/* 
-/* Base Button */
+
+
+/* ================= BUTTONS ================= */
+
 .btn {
   padding: 10px 18px;
   border-radius: 8px;
@@ -109,9 +133,8 @@ body {
   min-width: 100px;
 }
 
-/* Complete Button */
 .btn-complete {
-  background-color: #16a34a;   /* strong green */
+  background-color: #16a34a;
   color: white;
 }
 
@@ -119,9 +142,8 @@ body {
   background-color: #15803d;
 }
 
-/* Delete Button */
 .btn-delete {
-  background-color: #dc2626;   /* strong red */
+  background-color: #dc2626;
   color: white;
 }
 
@@ -129,12 +151,137 @@ body {
   background-color: #b91c1c;
 }
 
-/* Disabled state (optional future use) */
 .btn:disabled {
   opacity: 0.6;
   cursor: not-allowed;
 }
-/* Footer */
+
+
+/* ================= TASK ACTIONS ================= */
+
+.task-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.completed-text {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+
+/* ================= ANALYTICS ================= */
+
+.analytics-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+.analytics-grid {
+  display: grid;
+  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.analytics-card {
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  background: rgba(255,255,255,0.85);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.dark .analytics-card {
+  background: #1e293b;
+}
+
+.analytics-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.analytics-card p {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+
+/* ================= REPORTS PAGE ================= */
+
+.report-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.report-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 45px;
+  font-weight: 600;
+}
+
+.report-grid {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.report-card {
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  background: rgba(255,255,255,0.85);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.dark .report-card {
+  background: #1e293b;
+}
+
+.report-card:hover {
+  transform: translateY(-6px);
+}
+
+.report-label {
+  font-size: 1rem;
+  opacity: 0.8;
+  margin-bottom: 8px;
+}
+
+.report-number {
+  font-size: 2.4rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #6366f1;
+}
+
+.report-progress {
+  width: 100%;
+  height: 10px;
+  border-radius: 8px;
+  background: #e5e7eb;
+  overflow: hidden;
+}
+
+.dark .report-progress {
+  background: #334155;
+}
+
+.report-progress-bar {
+  height: 100%;
+  background: #6366f1;
+  border-radius: 8px;
+  transition: width 0.4s ease;
+}
+
+
+/* ================= FOOTER ================= */
+
 .footer {
   text-align: center;
   padding: 30px;
@@ -147,19 +294,19 @@ body {
   background: rgba(0,0,0,0.3);
 }
 
-.task-actions {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-}
-.completed-text {
-  text-decoration: line-through;
-  opacity: 0.6;
-}
+
+/* ================= RESPONSIVE ================= */
 
 @media (max-width: 768px) {
+
   .navbar {
     flex-direction: column;
+    gap: 10px;
   }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
 }
